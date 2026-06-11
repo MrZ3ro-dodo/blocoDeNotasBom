@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    max-height: 700px;
+}
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 10px 10px 0 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header .info {
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    overflow: hidden;
+}
+
+#notepad {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    font-family: 'Courier New', monospace;
+    font-size: 16px;
+    resize: none;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+#notepad:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.2);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background: #f5f5f5;
+    border-top: 1px solid #e0e0e0;
+    border-radius: 0 0 10px 10px;
+}
+
+.btn-clear {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.3s ease;
+}
+
+.btn-clear:hover {
+    background: #c0392b;
+}
+
+.btn-clear:active {
+    transform: scale(0.98);
+}
+
+.status {
+    font-size: 0.9em;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.status.saving {
+    color: #f39c12;
+}
+
+.status.saved {
+    color: #27ae60;
+}
+
+/* Responsivo para dispositivos menores */
+@media (max-width: 600px) {
+    .container {
+        max-height: 100vh;
+        height: auto;
+        border-radius: 0;
+    }
+
+    header {
+        padding: 20px;
+        border-radius: 0;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    .main-content {
+        padding: 20px;
+        min-height: 400px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        border-radius: 0;
+    }
+
+    .btn-clear {
+        width: 100%;
+    }
+}
